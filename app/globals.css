@@ -188,3 +188,31 @@ footer {
     gap: 4px;
   }
 }
+
+/* Legal pages (/terms, /privacy) */
+.legal h1 {
+  font-size: 40px;
+}
+
+.legal h2 {
+  font-size: 18px;
+  margin: 32px 0 8px;
+}
+
+.legal p {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.legal a {
+  color: var(--accent);
+}
+
+.legal-date {
+  font-size: 14px;
+}
+
+.legal-foot {
+  margin-top: 48px;
+  font-size: 14px;
+}
