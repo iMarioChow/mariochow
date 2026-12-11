@@ -1019,29 +1019,56 @@ button {
 }
 
 /* Legal pages (/terms, /privacy) */
+.legal {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--fg);
+}
+
+.legal .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin: 0 0 12px;
+}
+
 .legal h1 {
+  font-family: var(--serif);
+  font-weight: 400;
   font-size: 40px;
+  margin: 0 0 8px;
 }
 
 .legal h2 {
-  font-size: 18px;
-  margin: 32px 0 8px;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 36px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
 }
 
 .legal p {
-  color: var(--muted);
-  margin-bottom: 12px;
+  color: var(--dim);
+  margin: 0 0 12px;
 }
 
 .legal a {
-  color: var(--accent);
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .legal-date {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .legal-foot {
   margin-top: 48px;
-  font-size: 14px;
+  font-size: 13px;
 }
